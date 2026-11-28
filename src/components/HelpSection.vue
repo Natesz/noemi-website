@@ -35,5 +35,7 @@ const items = [
   { title: 'Beszédészlelés- és beszédértés-terápia' },
   { title: 'Komplex nyelvi fejlesztés' },
   { title: 'Nyelvi késés terápia, beszédindítás' },
+  { title: 'Iskola-előkészítés' },
+  { title: 'A beszédfolyamatosság zavarai', note: 'hadarás, dadogás' },
 ]
 </script>

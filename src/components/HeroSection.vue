@@ -9,7 +9,7 @@
             Szia, <span class="text-primary">Noémi</span> vagyok
           </h1>
           <p class="text-xl text-text-main leading-relaxed mb-8 max-w-md mx-auto md:mx-0">
-            Online logopédiai terápia gyerekeknek és felnőtteknek – játékosan, a saját tempódban.
+            Online logopédiai foglalkozásokat tartok gyerekeknek és felnőtteknek – egyénre szabottan, a saját tempódban.
           </p>
 
           <a :href="bookingUrl" target="_blank" rel="noopener" class="btn-primary text-lg px-10 py-4">

@@ -20,11 +20,13 @@
             szomatopedagógia szakirányon.
           </p>
           <p>
-            Gyerekeknél a <strong class="text-heading">játék</strong> a legfontosabb eszközöm,
-            felnőtteknél az otthon is könnyen gyakorolható feladatok.
+            Fontos számomra, hogy a tanítványaim önazonosan tudják kifejezni magukat, és elérjék
+            az egyéni céljaikat – hiszen a beszéd <strong class="text-heading">örömteli kapcsolódás</strong>.
           </p>
           <p>
-            Fontos nekem, hogy a beszéd ne félelem, hanem <strong class="text-heading">öröm</strong> legyen.
+            Pályafutásom során lehetőségem volt Németországban magyar nyelven logopédiai
+            fejlesztést tartani kint élő magyaroknak. Azóta is online, magyar nyelven tartok
+            foglalkozásokat a világ számos országában élő magyaroknak.
           </p>
         </div>
       </div>

@@ -4,6 +4,11 @@
  */
 export const email = 'nyevelkanoemi@gmail.com'
 
+export const instagram = {
+  label: 'noemionlinelogopedus',
+  url: 'https://www.instagram.com/noemionlinelogopedus/',
+}
+
 export const facebook = {
   label: 'Nyevelka Noémi – Logopédus online',
   url: 'https://www.facebook.com/noemilogopedus',
