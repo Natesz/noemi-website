@@ -16,7 +16,6 @@
       <li><strong>Név:</strong> {{ provider.name }} ({{ provider.legalForm }})</li>
       <li><strong>Székhely:</strong> {{ provider.address }}</li>
       <li><strong>E-mail:</strong> {{ provider.email }}</li>
-      <li><strong>Telefon:</strong> {{ provider.phone }}</li>
     </ul>
     <p>
       Adatvédelmi tisztviselő kijelölésére nem vagyok köteles, az adatkezeléssel kapcsolatos
@@ -25,9 +24,9 @@
 
     <h2>2. Milyen adatokat kezelek, és miért?</h2>
 
-    <h3>2.1. Kapcsolatfelvétel (űrlap, e-mail, telefon)</h3>
+    <h3>2.1. Kapcsolatfelvétel (űrlap, e-mail, Facebook-üzenet)</h3>
     <ul>
-      <li><strong>Kezelt adatok:</strong> név, e-mail cím, telefonszám (ha megadod), az üzenet tartalma.</li>
+      <li><strong>Kezelt adatok:</strong> név, e-mail cím, az üzenet tartalma.</li>
       <li><strong>Cél:</strong> a megkeresésed megválaszolása, időpont egyeztetése.</li>
       <li><strong>Jogalap:</strong> a hozzájárulásod – GDPR 6. cikk (1) a) pont.</li>
       <li><strong>Megőrzés:</strong> a megkeresés lezárásától számított 1 év, vagy amíg a hozzájárulást visszavonod.</li>
@@ -54,17 +53,22 @@
     <h3>2.3. Online időpontfoglalás</h3>
     <ul>
       <li>
-        <strong>Kezelt adatok:</strong> név, e-mail cím, a választott időpont és óratípus,
-        időzóna, valamint amit a foglalás megjegyzés mezőjébe írsz. Kérlek, ide
-        <strong>ne írj egészségi állapotra vonatkozó adatot</strong> – ezeket az első
-        foglalkozáson beszéljük át.
+        <strong>Kezelt adatok:</strong> számlázási név és cím, e-mail cím, a választott
+        időpont, a felmérésre érkező életkora, valamint a foglaláskor megadott rövid
+        leírás arról, miért keresel logopédust, és hogy jártál-e már logopédushoz. Ez utóbbiak
+        egészségi állapotra vonatkozó adatnak minősülhetnek, ezért a jelentkezéskor ehhez
+        külön, kifejezetten hozzájárulsz.
       </li>
-      <li><strong>Cél:</strong> a foglalás rögzítése, visszaigazolása, emlékeztető küldése, a videóhívás létrehozása.</li>
-      <li><strong>Jogalap:</strong> a szolgáltatás nyújtására irányuló szerződés teljesítése, illetve a szerződéskötést megelőző lépések – GDPR 6. cikk (1) b) pont.</li>
+      <li><strong>Cél:</strong> a jelentkezés rögzítése és visszaigazolása, a videóhívás linkjének elküldése, a felmérésre való felkészülés és a számla kiállítása.</li>
+      <li>
+        <strong>Jogalap:</strong> a szolgáltatás nyújtására irányuló szerződés teljesítése, illetve a
+        szerződéskötést megelőző lépések – GDPR 6. cikk (1) b) pont –, az egészségi állapotra
+        vonatkozó adatok esetében a kifejezett hozzájárulásod – GDPR 9. cikk (2) a) pont.
+      </li>
       <li><strong>Megőrzés:</strong> a foglalás időpontjától számított 1 év, ezt követően a foglalási rendszerből törlöm.</li>
       <li>
-        <strong>Fontos:</strong> a foglalási naptárat külső szolgáltató jeleníti meg, és csak akkor
-        töltődik be, ha erre a weboldalon külön rákattintasz. Addig a böngésződ nem lép kapcsolatba vele.
+        <strong>Fontos:</strong> a jelentkezési űrlapot a Google Forms szolgáltatás működteti; a
+        weboldal „Időpontot foglalok” gombja új lapon nyitja meg.
       </li>
     </ul>
 
@@ -107,24 +111,19 @@
           <td>technikai adatok (személyes adatot nem tárol)</td>
         </tr>
         <tr>
-          <td>Cal.com, Inc.</td>
-          <td>online időpontfoglaló rendszer üzemeltetése</td>
-          <td>név, e-mail cím, a foglalás időpontja és adatai</td>
+          <td>Google Ireland Ltd.</td>
+          <td>a jelentkezési űrlap (Google Forms), naptárkezelés és e-mailes levelezés (Gmail)</td>
+          <td>a jelentkezési űrlapon megadott adatok, a foglalkozás időpontja, a levelezés során megadott adatok</td>
         </tr>
         <tr>
-          <td>Google Ireland Ltd.</td>
-          <td>naptárkezelés (Google Calendar) és videóhívás (Google Meet)</td>
+          <td>Zoom Communications, Inc.</td>
+          <td>videóhívás a foglalkozásokhoz</td>
           <td>név, e-mail cím, a foglalkozás időpontja</td>
         </tr>
         <tr>
-          <td>[kitöltendő – e-mail szolgáltató]</td>
-          <td>e-mailes levelezés</td>
-          <td>a levelezés során megadott adatok</td>
-        </tr>
-        <tr>
-          <td>[kitöltendő – könyvelő]</td>
-          <td>könyvelés, számlázás</td>
-          <td>számlázási adatok</td>
+          <td>KBOSS.hu Kft. (Számlázz.hu)</td>
+          <td>számla kiállítása és küldése</td>
+          <td>számlázási név és cím, e-mail cím, a szolgáltatás és a fizetett összeg</td>
         </tr>
       </tbody>
     </table>

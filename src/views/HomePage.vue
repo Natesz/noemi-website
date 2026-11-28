@@ -2,28 +2,24 @@
   <NavBar />
   <main>
     <HeroSection />
-    <IntroSection />
+    <HelpSection />
     <AboutSection />
-    <ServicesSection />
     <PricingSection />
-    <BookingSection />
-    <AppointmentsSection />
-    <ContactSection />
+    <StepsSection />
   </main>
-  <FooterSection wave-fill="#F5F7F9" />
+  <FooterSection />
+  <ScrollTopButton />
   <CookieBanner />
 </template>
 
 <script setup>
 import NavBar from '../components/NavBar.vue'
 import HeroSection from '../components/HeroSection.vue'
-import IntroSection from '../components/IntroSection.vue'
+import HelpSection from '../components/HelpSection.vue'
 import AboutSection from '../components/AboutSection.vue'
-import ServicesSection from '../components/ServicesSection.vue'
 import PricingSection from '../components/PricingSection.vue'
-import BookingSection from '../components/BookingSection.vue'
-import AppointmentsSection from '../components/AppointmentsSection.vue'
-import ContactSection from '../components/ContactSection.vue'
+import StepsSection from '../components/StepsSection.vue'
 import FooterSection from '../components/FooterSection.vue'
+import ScrollTopButton from '../components/ScrollTopButton.vue'
 import CookieBanner from '../components/CookieBanner.vue'
 </script>

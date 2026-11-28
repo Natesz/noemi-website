@@ -1,19 +1,18 @@
 /**
  * A jogi oldalak (impresszum, adatkezelés, ÁSZF, süti) innen olvassák a cégadatokat.
- * Éles indulás előtt a [kitöltendő] értékeket kell valós adatokra cserélni – csak itt,
- * a szöveg minden előfordulási helyén automatikusan frissül.
+ * Csak itt kell módosítani, a szöveg minden előfordulási helyén automatikusan frissül.
+ * Telefonszám szándékosan NINCS: sehol nem jelenhet meg az oldalon.
  */
 export const provider = {
-  name: '[kitöltendő – teljes név]',
-  profession: 'logopédus, szomatopedagógus, gyógymasszőr, jógaoktató',
+  name: 'Nyevelka Noémi Anna',
+  profession: 'logopédus, szomatopedagógus, jógaoktató',
   legalForm: 'egyéni vállalkozó',
-  address: '[kitöltendő – székhely: postai cím]',
+  address: '2164 Váchartyán, József Attila út 36.',
   email: 'nyevelkanoemi@gmail.com',
-  phone: '[kitöltendő – telefonszám]',
-  taxNumber: '[kitöltendő – adószám]',
-  registrationNumber: '[kitöltendő – nyilvántartási szám]',
-  bankAccount: '[kitöltendő – bankszámlaszám]',
-  website: '[kitöltendő – weboldal címe]',
+  taxNumber: '69172775-1-33',
+  euTaxNumber: 'HU69172775',
+  registrationNumber: '52803330',
+  website: 'https://nyevelkanoemi.netlify.app',
 }
 
 export const host = {
@@ -23,5 +22,8 @@ export const host = {
   website: 'https://www.netlify.com',
 }
 
+/** A felmérés díja – a Google-űrlap leírásában is ez szerepel, a kettőnek egyeznie kell. */
+export const assessmentPrice = '14 000 Ft'
+
 /** Utolsó módosítás dátuma – dokumentumváltozáskor frissítsd. */
-export const effectiveDate = '2026. augusztus 11.'
+export const effectiveDate = '2026. december 1.'

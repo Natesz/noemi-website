@@ -12,9 +12,8 @@
         <tr><th>Székhely</th><td>{{ provider.address }}</td></tr>
         <tr><th>Nyilvántartási szám</th><td>{{ provider.registrationNumber }}</td></tr>
         <tr><th>Adószám</th><td>{{ provider.taxNumber }}</td></tr>
+        <tr><th>Közösségi adószám</th><td>{{ provider.euTaxNumber }}</td></tr>
         <tr><th>E-mail</th><td>{{ provider.email }}</td></tr>
-        <tr><th>Telefon</th><td>{{ provider.phone }}</td></tr>
-        <tr><th>Bankszámlaszám</th><td>{{ provider.bankAccount }}</td></tr>
         <tr><th>Weboldal</th><td>{{ provider.website }}</td></tr>
       </tbody>
     </table>
@@ -32,7 +31,7 @@
     <h2>Felügyeleti szervek, panaszkezelés</h2>
     <p>
       A szolgáltatással kapcsolatos panaszodat elsősorban közvetlenül nálam jelezheted a fenti
-      e-mail címen vagy telefonszámon. A panaszt annak beérkezésétől számított 30 napon belül
+      e-mail címen. A panaszt annak beérkezésétől számított 30 napon belül
       kivizsgálom, és írásban válaszolok.
     </p>
     <p>Ha a panasz kezelésével nem vagy elégedett, az alábbi szervekhez fordulhatsz:</p>

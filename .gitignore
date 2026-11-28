@@ -7,3 +7,5 @@ dist
 # Local Netlify folder
 .netlify
 deno.lock
+# Bemásolt eredeti fotók (az egyiken telefonszám) – a feldolgozott változatok a public/ mappában vannak
+/*.jpg

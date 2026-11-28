@@ -1,140 +1,65 @@
 <template>
-  <section id="arak" class="py-24 bg-bg-soft">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center mb-16">
-        <p class="section-label">Díjszabás</p>
-        <h2 class="section-title">Árak</h2>
-        <div class="section-divider"></div>
-        <p class="section-subtitle">
-          A logopédiai alkalmak díjait alább találod. A jóga- és masszázsárakat
-          egyeztetés után, egyedileg beszéljük meg.
-        </p>
+  <section id="arak" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-5">
+      <h2 class="section-title">Árak</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">Minden alkalom online, Zoomon zajlik.</p>
+
+      <!-- Felmérés -->
+      <div class="rounded-2xl bg-primary text-white p-7 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+        <div>
+          <p class="text-sm uppercase tracking-[0.15em] text-white/80 font-semibold">Első alkalom</p>
+          <p class="font-serif text-2xl sm:text-3xl font-semibold mt-1">Logopédiai felmérés</p>
+          <p class="text-white/85 mt-1">60 perc</p>
+        </div>
+        <p class="font-serif text-4xl font-semibold whitespace-nowrap">{{ assessment }}</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
-        <div
-          v-for="plan in plans"
-          :key="plan.title"
-          class="bg-white rounded-2xl overflow-hidden shadow-sm ring-1 ring-line hover:shadow-md transition-shadow duration-300 flex flex-col h-full"
-          :class="{ 'ring-2 ring-primary': plan.featured }"
-        >
-          <!-- Fejléc -->
-          <div class="px-8 pt-8 pb-6" :style="{ background: plan.headerBg }">
-            <div v-if="plan.featured" class="text-xs font-semibold tracking-widest uppercase text-white/80 mb-2">
-              Legnépszerűbb
-            </div>
-            <h3 class="font-serif text-2xl font-semibold mb-1" :class="plan.featured ? 'text-white' : 'text-heading'">
-              {{ plan.title }}
-            </h3>
-            <p class="text-sm" :class="plan.featured ? 'text-white/80' : 'text-text-main/70'">
-              {{ plan.subtitle }}
-            </p>
+      <!-- Foglalkozások -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+        <div v-for="plan in plans" :key="plan.length" class="rounded-2xl ring-1 ring-line bg-bg-soft p-6 sm:p-7">
+          <p class="font-serif text-2xl font-semibold text-heading">{{ plan.length }} perces foglalkozás</p>
+
+          <div class="flex items-baseline justify-between py-4 border-b border-line">
+            <span class="text-text-main">1 alkalom</span>
+            <span class="text-xl font-semibold text-heading">{{ ft(plan.single) }}</span>
           </div>
 
-          <!-- Árak -->
-          <div class="px-8 pb-8 pt-6 flex flex-col flex-1">
-            <template v-if="plan.groups">
-              <div v-for="(group, gi) in plan.groups" :key="group.label" :class="gi > 0 ? 'mt-6' : ''">
-                <p class="text-[11px] font-semibold tracking-[0.15em] uppercase text-muted mb-1">
-                  {{ group.label }}
-                </p>
-                <div
-                  v-for="item in group.items"
-                  :key="item.name + item.duration"
-                  class="flex items-center justify-between py-3 border-b border-line last:border-0"
-                >
-                  <div>
-                    <p class="text-sm font-medium text-heading leading-snug">{{ item.name }}</p>
-                    <p v-if="item.duration" class="text-xs text-muted mt-0.5">{{ item.duration }}</p>
-                  </div>
-                  <p class="font-semibold text-primary-dark whitespace-nowrap ml-4">{{ item.price }}</p>
-                </div>
-              </div>
-            </template>
-
-            <p v-else class="text-sm text-text-main/80 leading-relaxed py-3">
-              {{ plan.note }}
-            </p>
-
-            <RouterLink
-              :to="{ path: '/', hash: plan.ctaHash }"
-              class="mt-7 block text-center"
-              :class="plan.featured ? 'btn-primary' : 'btn-outline'"
-            >
-              {{ plan.cta }}
-            </RouterLink>
+          <div v-for="pass in plan.passes" :key="pass.count" class="py-4 border-b border-line last:border-0">
+            <div class="flex items-baseline justify-between">
+              <span class="text-text-main">{{ pass.count }} alkalmas bérlet</span>
+              <span class="text-xl font-semibold text-heading">{{ ft(pass.price) }}</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between mt-1.5 gap-2">
+              <span class="text-sm text-muted">{{ ft(Math.round(pass.price / pass.count)) }} / alkalom</span>
+              <span class="text-sm font-semibold text-primary-dark bg-primary-soft rounded-full px-3 py-1 whitespace-nowrap">
+                −{{ saving(plan, pass).percent }}% · {{ ft(saving(plan, pass).amount) }}-tal olcsóbb
+              </span>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="mt-12 max-w-3xl mx-auto bg-white rounded-2xl p-6 ring-1 ring-line">
-        <p class="text-sm text-text-main/80 leading-relaxed">
-          <strong class="text-heading">Jó, ha tudod:</strong> a közös munkát logopédiai
-          felméréssel kezdjük, amely alapján kiderül, milyen terápiás terv illik hozzád vagy a
-          gyermekedhez. A rendszeres foglalkozások 4 vagy 8 alkalmas bérlettel vehetők igénybe.
-          A logopédiai és jógafoglalkozások online zajlanak. Lemondást a foglalkozás
-          előtt legalább 24 órával kérek – ilyenkor az alkalom díjmentesen áthelyezhető.
-          Fizetés előre, banki átutalással lehetséges.
-        </p>
-        <p class="text-xs text-muted mt-4">
-          * Az árak tájékoztató jellegűek, és nem minősülnek ajánlattételnek.
-        </p>
-      </div>
+      <p class="text-center text-muted mt-8 max-w-2xl mx-auto">
+        Fizetés átutalással: az egyes alkalmakról az óra után küldök számlát, a bérletet előre kell kifizetni.
+      </p>
     </div>
   </section>
 </template>
 
 <script setup>
-/**
- * A logopédia árak valósak (2026. szeptember). A rendszeres 30/45 perces foglalkozás
- * kizárólag bérlettel vehető igénybe, alkalmankénti díja nincs.
- * A jógánál és a masszázsnál szándékosan nincs ár – ezekre egyeztetés után adunk ajánlatot.
- */
+import { assessmentPrice as assessment } from '../data/impresszumData'
+
 const plans = [
-  {
-    title: 'Logopédia',
-    subtitle: 'Egyéni, online foglalkozás',
-    headerBg: 'linear-gradient(135deg, #EAF3F9, #D6E9F5)',
-    featured: true,
-    cta: 'Időpontot foglalok',
-    ctaHash: '#foglalas',
-    groups: [
-      {
-        label: 'Egyedi alkalmak',
-        items: [
-          { name: 'Logopédiai felmérés', duration: '60 perc', price: '13 500 Ft' },
-          { name: 'Konzultáció', duration: '30 perc', price: '9 500 Ft' },
-          { name: 'Szakvélemény', duration: 'írásos dokumentum', price: '8 000 Ft' },
-        ],
-      },
-      {
-        label: 'Bérletek',
-        items: [
-          { name: '30 perces foglalkozás', duration: '4 alkalom', price: '34 000 Ft' },
-          { name: '30 perces foglalkozás', duration: '8 alkalom', price: '67 000 Ft' },
-          { name: '45 perces foglalkozás', duration: '4 alkalom', price: '44 000 Ft' },
-          { name: '45 perces foglalkozás', duration: '8 alkalom', price: '87 000 Ft' },
-        ],
-      },
-    ],
-  },
-  {
-    title: 'Jógaoktatás',
-    subtitle: 'Egyéni és kis csoportos óra',
-    headerBg: 'linear-gradient(135deg, #8DBAD4, #6A9CBB)',
-    featured: false,
-    cta: 'Érdeklődöm',
-    ctaHash: '#kapcsolat',
-    note: 'Hatha, yin és női jóga – egyéni és kis csoportos órákban. Az óra díját és időpontját egyeztetés után, a létszám és az óratípus alapján beszéljük meg. Írj nekem, és megtaláljuk a hozzád illő formát.',
-  },
-  {
-    title: 'Masszőr',
-    subtitle: 'Relaxációs és gyógymasszázs',
-    headerBg: 'linear-gradient(135deg, #EDF0F3, #DDE3E8)',
-    featured: false,
-    cta: 'Érdeklődöm',
-    ctaHash: '#kapcsolat',
-    note: 'A masszázs személyes jelenlétet igényel, ezért az időpontot és a díjat egyeztetés után, egyedileg beszéljük meg. Írj nekem, és megkeressük a hozzád illő megoldást.',
-  },
+  { length: 30, single: 9000,  passes: [{ count: 4, price: 34000 }, { count: 8, price: 67000 }] },
+  { length: 45, single: 12000, passes: [{ count: 4, price: 44000 }, { count: 8, price: 87000 }] },
 ]
+
+// Mindig ezres tagolás (a hu-HU locale a 4 jegyű számokat nem tagolja): 9000 → 9 000 Ft
+const ft = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' Ft'
+
+function saving(plan, pass) {
+  const full = plan.single * pass.count
+  return { amount: full - pass.price, percent: Math.round(((full - pass.price) / full) * 100) }
+}
 </script>
