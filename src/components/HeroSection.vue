@@ -4,12 +4,11 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 items-center">
 
         <div class="text-center md:text-left order-2 md:order-1">
-          <p class="section-label">Online logopédus</p>
           <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-heading leading-tight mb-6">
             Szia, <span class="text-primary">Noémi</span> vagyok
           </h1>
           <p class="text-xl text-text-main leading-relaxed mb-8 max-w-md mx-auto md:mx-0">
-            Online logopédiai foglalkozásokat tartok gyerekeknek és felnőtteknek – egyénre szabottan, a saját tempódban.
+            Online logopédiai foglalkozásokat tartok gyerekeknek és felnőtteknek – egyénre szabottan, a saját tempódhoz igazítva.
           </p>
 
           <a :href="bookingUrl" target="_blank" rel="noopener" class="btn-primary text-lg px-10 py-4">

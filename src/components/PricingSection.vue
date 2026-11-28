@@ -39,10 +39,6 @@
           </div>
         </div>
       </div>
-
-      <p class="text-center text-muted mt-8 max-w-2xl mx-auto">
-        Fizetés átutalással: az egyes alkalmakról az óra után küldök számlát, a bérletet előre kell kifizetni.
-      </p>
     </div>
   </section>
 </template>

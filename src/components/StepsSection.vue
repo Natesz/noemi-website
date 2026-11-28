@@ -10,9 +10,12 @@
           v-for="item in traits"
           :key="item.title"
           class="bg-white rounded-2xl p-6 ring-1 ring-line flex items-start gap-4"
-          :class="{ 'sm:col-span-2': item.wide }"
         >
-          <span class="text-3xl leading-none flex-shrink-0" aria-hidden="true">{{ item.icon }}</span>
+          <span class="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center flex-shrink-0" aria-hidden="true">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+            </svg>
+          </span>
           <span>
             <span class="block font-serif text-xl font-semibold text-heading">{{ item.title }}</span>
             <span class="block text-text-main mt-1">{{ item.text }}</span>
@@ -49,11 +52,12 @@
 import { bookingUrl } from '../data/contact'
 
 const traits = [
-  { icon: '🎯', title: 'Egyénre szabva', text: 'Minden óra a te terápiás céljaidra épül, a saját tempódban.' },
-  { icon: '💬', title: 'Spontán beszélgetés', text: 'A gyakorlás kötetlen beszélgetésből indul, nem száraz feladatsorból.' },
-  { icon: '🧩', title: 'Játékosan', text: 'Gyerekeknél játékos feladatokkal dolgozunk.' },
-  { icon: '📝', title: 'Házi feladat', text: 'Minden alkalom után kapsz házi feladatot, hogy otthon is gyakorolhass.' },
-  { icon: '😄', title: 'Sokat nevetünk', text: 'A humor nem áll messze tőlem – az óráinkon sokat szoktunk nevetni.', wide: true },
+  { title: 'Egyénre szabva', text: 'Minden órán a te céljaidat tartjuk szem előtt, a saját tempódban haladhatsz.' },
+  { title: 'Spontán beszélgetés', text: 'A gyakorlás kötetlen beszélgetésből indul, nem száraz feladatsorból.' },
+  { title: 'Játékosan', text: 'Gyerekeknél játékos feladatokkal dolgozunk.' },
+  { title: 'Házi feladat', text: 'Minden alkalom után kapsz házi feladatot, hogy otthon is gyakorolhass.' },
+  { title: 'Rendszeres visszajelzés', text: 'Rendszeresen elmondom, hol tartasz, mi megy már jól, és min dolgozunk tovább.' },
+  { title: 'Jókedvvel', text: 'A nevetés és a jókedv gyakori vendég az óráinkon.' },
 ]
 
 const steps = [
