@@ -1,7 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomePage from '../views/HomePage.vue'
-import AdminPage from '../views/AdminPage.vue'
-import TitkosPage from '../views/TitkosPage.vue'
 import ImpresszumPage from '../views/ImpresszumPage.vue'
 import AdatkezelesPage from '../views/AdatkezelesPage.vue'
 import AszfPage from '../views/AszfPage.vue'
@@ -11,8 +9,6 @@ export default createRouter({
   history: createWebHistory(),
   routes: [
     { path: '/', component: HomePage },
-    { path: '/admin', component: AdminPage },
-    { path: '/titkos', component: TitkosPage },
     { path: '/impresszum', component: ImpresszumPage },
     { path: '/adatkezelesi-tajekoztato', component: AdatkezelesPage },
     { path: '/aszf', component: AszfPage },

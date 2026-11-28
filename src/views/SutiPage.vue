@@ -49,9 +49,8 @@
 
     <h3>Beágyazott, harmadik féltől származó tartalom</h3>
     <p>
-      Az oldal betűtípusokat a Google Fonts szolgáltatásából, a szabad időpontok képét pedig a
-      Cloudinary tartalomkiszolgálójáról tölti be. Ezek a szolgáltatók a tartalom kiszolgálása
-      során technikai adatokat (pl. IP-cím, böngészőtípus) ismerhetnek meg, sütit azonban ehhez
+      Az oldal a betűtípusokat a Google Fonts szolgáltatásából tölti be. A szolgáltató a
+      tartalom kiszolgálása során technikai adatokat (pl. IP-cím, böngészőtípus) ismerhetnek meg, sütit azonban ehhez
       nem helyeznek el a böngésződben.
     </p>
 

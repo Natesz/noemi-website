@@ -106,11 +106,6 @@
           <td>a weboldal használata során keletkező technikai adatok</td>
         </tr>
         <tr>
-          <td>Cloudinary Ltd.</td>
-          <td>a weboldalon megjelenő képek tárolása és kiszolgálása</td>
-          <td>technikai adatok (személyes adatot nem tárol)</td>
-        </tr>
-        <tr>
           <td>Google Ireland Ltd.</td>
           <td>a jelentkezési űrlap (Google Forms), naptárkezelés és e-mailes levelezés (Gmail)</td>
           <td>a jelentkezési űrlapon megadott adatok, a foglalkozás időpontja, a levelezés során megadott adatok</td>
