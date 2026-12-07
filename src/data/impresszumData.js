@@ -12,7 +12,7 @@ export const provider = {
   taxNumber: '69172775-1-33',
   euTaxNumber: 'HU69172775',
   registrationNumber: '52803330',
-  website: 'https://nyevelkanoemi.netlify.app',
+  website: 'https://nyevelkanoemi.hu',
 }
 
 export const host = {

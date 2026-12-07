@@ -2,6 +2,13 @@
   command = "npm run build"
   publish = "dist"
 
+# A régi netlify.app cím 301-gyel a saját domainre (ne legyen duplikált tartalom a Google-ben)
+[[redirects]]
+  from = "https://nyevelkanoemi.netlify.app/*"
+  to = "https://nyevelkanoemi.hu/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
