@@ -10,3 +10,5 @@ deno.lock
 # Bemásolt eredeti fotók (az egyiken telefonszám) – a feldolgozott változatok a public/ mappában vannak
 /*.jpg
 /*.png
+# Rackhost/domain képernyőképek (személyes adatok, 2FA QR) – nem mehetnek fel a GitHubra
+/domain/
